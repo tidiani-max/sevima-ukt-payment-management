@@ -1,5 +1,5 @@
 # 🎓 SEVIMA UKT
-### Multi-Tenant University Tuition Billing & Payment Reconciliation Platform
+### Multi-Tenant Universities Tuition Billing & Payment Reconciliation Platform
 
 <div align="center">
 
